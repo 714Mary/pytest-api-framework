@@ -45,3 +45,4 @@ def jdbc_assert(case):
             result = send_jdbc_request(case["sql_check"])
             logging.info(f"3.JDBC响应断言内容: 实际结果({result}) == 预期结果({case['sql_expected']})")
             assert result == case["sql_expected"]
+
